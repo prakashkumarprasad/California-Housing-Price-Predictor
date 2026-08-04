@@ -2,7 +2,7 @@
 
 Predicts median house values for California census districts. Built on the classic 1990 housing dataset, extended with custom feature engineering, hyperparameter tuning, and a deployed interactive app.
 
-**🔗 Live demo:** _[add your Streamlit link here once deployed]_
+**🔗 Live demo:**(https://california-housing-price-predictor-cqntyvf99yf6t9fpck8mzh.streamlit.app/)
 
 ## Results
 
